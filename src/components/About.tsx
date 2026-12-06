@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function About() {
   return (
     <section id="about" className="relative overflow-hidden bg-holly-light/10 py-20">
@@ -58,10 +60,16 @@ export default function About() {
         </div>
 
         <div className="order-1 flex justify-center md:order-2">
-          <div className="relative flex h-64 w-64 items-center justify-center rounded-full bg-gradient-to-br from-gold-light to-gold shadow-xl sm:h-80 sm:w-80">
-            <span className="text-8xl sm:text-9xl" aria-hidden="true">
-              🦌
-            </span>
+          <div className="relative h-64 w-64 rounded-full bg-gradient-to-br from-gold-light to-gold p-2 shadow-xl sm:h-80 sm:w-80">
+            <div className="relative h-full w-full overflow-hidden rounded-full">
+              <Image
+                src="/book/bruce-book-images/02-dreaming-to-fly.png"
+                alt="Bruce the Christmas Moose wearing pine-branch wings in a snowy forest"
+                fill
+                className="object-cover object-[55%_50%] scale-125 origin-[50%_12%]"
+                sizes="(min-width: 640px) 20rem, 16rem"
+              />
+            </div>
             <span
               className="absolute -right-2 top-6 text-4xl sm:text-5xl"
               aria-hidden="true"
